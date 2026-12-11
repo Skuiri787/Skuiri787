@@ -46,9 +46,9 @@ I enjoy working with real-world datasets, exploring patterns through data, and t
 &nbsp;&nbsp;
 <img src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg" height="48" alt="Seaborn" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/powerbi/F2C811" height="48" alt="Power BI" />
+<img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" height="48" alt="Power BI" />
 &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="48" alt="Microsoft Excel" />
+<img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Excel-Workbook.svg" height="48" alt="Microsoft Excel" />
 </p>
 
 ### 💻 Tools
