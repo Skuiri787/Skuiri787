@@ -42,17 +42,21 @@ I enjoy working with real-world datasets, exploring patterns through data, and t
 ### 📈 Visualization
 
 <p>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel dashboards" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="48" alt="Matplotlib" />
+&nbsp;&nbsp;
+<img src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg" height="48" alt="Seaborn" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" height="48" alt="Power BI" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="48" alt="Microsoft Excel" />
 </p>
 
 ### 💻 Tools
 
 <p>
-<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-<img src="https://skillicons.dev/icons?i=vscode,github" alt="VS Code and GitHub" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter Notebook" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=vscode,github" height="48" alt="VS Code and GitHub" />
 </p>
 
 **Jupyter Notebook · VS Code · GitHub**
