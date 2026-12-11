@@ -41,12 +41,18 @@ I enjoy working with real-world datasets, exploring patterns through data, and t
 
 ### 📈 Visualization
 
-**Matplotlib · Seaborn · Power BI · Excel Dashboards**
+<p>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel dashboards" />
+</p>
 
 ### 💻 Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=jupyter,vscode,github" alt="Jupyter, VS Code and GitHub" />
+<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+<img src="https://skillicons.dev/icons?i=vscode,github" alt="VS Code and GitHub" />
 </p>
 
 **Jupyter Notebook · VS Code · GitHub**
