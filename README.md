@@ -67,45 +67,13 @@ MS Excel  →  MySQL  →  Power BI  →  Python  →  EDA  →  Statistics  →
 
 ## 🚀 Projects
 
-### 🏏 RCB IPL Performance Analysis
-**MySQL · SQL · Excel**
-
-Analyzed IPL data to understand RCB's performance gaps and identify data-driven factors behind its lack of an IPL title.
-
-**[View Project →](https://github.com/Skuiri787/rcb_ipl_performance_analysis)**
-
-### 📞 AstroSage Call Center Optimization
-**Microsoft Excel · Pivot Tables · Data Analysis**
-
-Analyzed 28,027 call records and developed a ₹1 Crore investment allocation strategy to improve call-center efficiency, customer satisfaction, and revenue performance.
-
-**[View Project →](https://github.com/Skuiri787/Astrosage_Analysis)**
-
-### 🏥 Columbia Asia Hospital Analytics Dashboard
-**Power BI · SQL · DAX · Power Query · Excel**
-
-Interactive healthcare analytics project covering hospital revenue, patient visits, waiting time, satisfaction, departments, and doctor performance.
-
-**[View Project →](https://github.com/Skuiri787/Colombia_Asia_Hospital)**
-
-### 🏨 Hotel Booking EDA
-**Python · Pandas · NumPy · Matplotlib · Seaborn**
-
-End-to-end exploratory data analysis covering booking patterns, cancellations, customer segments, ADR, lead time, and seasonal trends.
-
-**[View Project →](https://github.com/Skuiri787/Hospital_Booking_Applicationn-eda1)**
-
-### 🐦 Twitter Advertising A/B Testing
-**Python · Pandas · SciPy · Statsmodels · Statistical Testing**
-
-Evaluated click-based versus impression-based billing to determine whether impression-based billing reduces advertiser overspending.
-
-**[View Project →](https://github.com/Skuiri787/Twitter_AB_Testing)**
-
-### 📱 Social Media Advertising Analysis & Conversion Prediction
-**Python · Pandas · EDA · Machine Learning**
-
-Analyzed social media advertising campaigns and explored campaign performance and conversion-related patterns using data analysis and machine learning.
+- [🏏 RCB IPL Performance Analysis](https://github.com/Skuiri787/rcb_ipl_performance_analysis)
+- [📞 AstroSage Call Center Optimization](https://github.com/Skuiri787/Astrosage_Analysis)
+- [🏥 Columbia Asia Hospital Analytics Dashboard](https://github.com/Skuiri787/Colombia_Asia_Hospital)
+- [🏨 Hotel Booking EDA](https://github.com/Skuiri787/Hospital_Booking_Applicationn-eda1)
+- [🐦 Twitter Advertising A/B Testing](https://github.com/Skuiri787/Twitter_AB_Testing)
+- [📱 Social Media Advertising Campaign Analysis](https://github.com/Skuiri787/Social_Media_Advertising_Campaign_Analysis)
+- [🚗 Tesla Stock Market Performance Analysis](https://github.com/Skuiri787/Tesla_Stock_Market_Performance_Analysis)
 
 ---
 
