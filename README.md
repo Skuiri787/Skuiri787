@@ -34,10 +34,16 @@ I enjoy working with real-world datasets, exploring patterns through data, and t
 ### 📊 Data & Analytics
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL" />
+<img src="https://skillicons.dev/icons?i=python,mysql" height="48" alt="Python and MySQL" />
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scipy/scipy-original.svg" height="48" alt="SciPy for scientific and statistical computing" />
 </p>
 
-**Python · SQL · NumPy · Pandas · Statistics · EDA · Power BI · Microsoft Excel**
+**Python · SQL · NumPy · Pandas · Statistics · EDA**
 
 ### 📈 Visualization
 
@@ -50,6 +56,8 @@ I enjoy working with real-world datasets, exploring patterns through data, and t
 &nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Excel-Workbook.svg" height="48" alt="Microsoft Excel" />
 </p>
+
+**Matplotlib · Seaborn · Power BI · Microsoft Excel Dashboards**
 
 ### 💻 Tools
 
