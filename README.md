@@ -39,8 +39,6 @@ I enjoy working with real-world datasets, exploring patterns through data, and t
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scipy/scipy-original.svg" height="48" alt="SciPy for scientific and statistical computing" />
 </p>
 
 **Python · SQL · NumPy · Pandas · Statistics · EDA**
@@ -57,17 +55,21 @@ I enjoy working with real-world datasets, exploring patterns through data, and t
 <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Excel-Workbook.svg" height="48" alt="Microsoft Excel" />
 </p>
 
-**Matplotlib · Seaborn · Power BI · Microsoft Excel Dashboards**
+**Matplotlib · Seaborn · Power BI · Microsoft Excel**
 
 ### 💻 Tools
 
 <p>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter Notebook" />
 &nbsp;&nbsp;
+<img src="https://colab.research.google.com/img/colab_favicon_256px.png" height="48" alt="Google Colab" />
+&nbsp;&nbsp;
+<img src="https://www.google.com/s2/favicons?domain=sheets.google.com&sz=128" height="48" alt="Google Sheets" />
+&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=vscode,github" height="48" alt="VS Code and GitHub" />
 </p>
 
-**Jupyter Notebook · VS Code · GitHub**
+**Jupyter Notebook · Google Colab · Google Sheets · VS Code · GitHub**
 
 ---
 
